@@ -1,36 +1,38 @@
 # Jumping Frog
 
-Clicchi la rana. La rana salta. Il contatore sale. Non è un gioco profondo, è una rana.
+You click the frog. The frog jumps. The counter goes up. It is not a deep game, it is a frog.
 
-**▶︎ [jumping-frog.vercel.app](https://jumping-frog.vercel.app/)**
+**▶︎ [Live demo](https://jumpingfrog.saturnhati.com)**
 
-## Cosa fa
+## What it does
 
-- Un click = un salto, con animazione e ombra — tutto in CSS.
-- Un contatore dei salti, perché i numeri che salgono sono divertenti.
-- Dopo un numero casuale di salti (tra 20 e 90) la rana si stanca e cambia espressione.
-- Dieci salti dopo... succede una cosa. Non te la spoilero.
+- One click = one jump, with animation and shadow — all in CSS.
+- A jump counter, because numbers going up are fun.
+- After a random number of jumps (between 20 and 90) the frog gets tired and changes expression.
+- Ten jumps later... something happens. No spoilers.
 
-> ⚠️ **Avviso luci lampeggianti.** Alla fine succede un effetto con lampeggio rapido, e prima
-> parte una modale che chiede se soffri di epilessia: se rispondi di sì, il lampeggio non parte.
-> Se il lampeggio ti dà fastidio in generale, evita di arrivare fino in fondo.
+> ⚠️ **Flashing lights warning.** At the end there is a fast flashing effect, and first a modal asks whether you have epilepsy: if you answer yes, the flashing does not start. If flashing bothers you in general, avoid reaching the end.
 
-## Come è fatto
+## How it is built
 
-Tre file e niente altro: `index.html`, `css/style.css`, `js/index.js`. Nessun build step,
-nessuna dipendenza, nessun framework.
+Three files and nothing else: `index.html`, `css/style.css`, `js/index.js`. No build step, no dependencies, no framework.
 
-- Il salto è una classe CSS aggiunta al click e rimossa dopo 1,5s con `setTimeout`.
-- La soglia di stanchezza è un numero scelto a caso da un array, così ogni partita è diversa.
-- Le immagini della rana sono tre: normale, che piange, morta.
+- The jump is a CSS class added on click and removed after 1.5s with `setTimeout`.
+- The tiredness threshold is a number picked at random from an array, so every run is different.
+- The frog images are three: normal, crying, dead.
 
-Font da Google Fonts e icone da FontAwesome via CDN: senza rete l'app funziona, ma senza
-quelle due cose.
+Fonts from Google Fonts and icons from FontAwesome via CDN: without network the app works, but without those two things.
 
-## Avvio
+🇬🇧 English · [Italiano](README.it.md)
 
-Apri `index.html` nel browser, oppure:
+## Run it
+
+Open `index.html` in the browser, or:
 
 ```bash
 python3 -m http.server 8000
 ```
+
+## License
+
+[MIT](LICENSE)
